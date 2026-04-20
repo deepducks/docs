@@ -4047,7 +4047,7 @@ quack <command> <workflow.yaml> [flags]
     Auto-detects your package manager (apt, brew, bun, npm) and installs accordingly. Falls back to downloading a standalone binary.
 
     ```bash
-    curl -fsSL https://duckflux.github.io/apt-repo/install.sh | bash
+    curl -fsSL https://deepducks.github.io/apt-repo/install.sh | bash
     ```
   </TabItem>
 
@@ -4063,7 +4063,7 @@ quack <command> <workflow.yaml> [flags]
     Install via apt:
 
     ```bash
-    curl -fsSL https://duckflux.github.io/apt-repo/install.sh | bash
+    curl -fsSL https://deepducks.github.io/apt-repo/install.sh | bash
     ```
   </TabItem>
 
@@ -4098,7 +4098,7 @@ quack <command> <workflow.yaml> [flags]
   </TabItem>
 
   <TabItem label="Binaries">
-    Download a self-contained binary (no Node.js or Bun required) from the [GitHub Releases page](https://github.com/duckflux/runtime-js/releases/latest).
+    Download a self-contained binary (no Node.js or Bun required) from the [GitHub Releases page](https://github.com/deepducks/runtime-js/releases/latest).
 
     | Platform | File |
     |---|---|
@@ -4112,7 +4112,7 @@ quack <command> <workflow.yaml> [flags]
 
     ```bash
     # Example for macOS ARM64 — replace the filename for your platform
-    curl -fsSL https://github.com/duckflux/runtime-js/releases/latest/download/quack-darwin-arm64 \
+    curl -fsSL https://github.com/deepducks/runtime-js/releases/latest/download/quack-darwin-arm64 \
       -o /usr/local/bin/quack
     chmod +x /usr/local/bin/quack
     quack version

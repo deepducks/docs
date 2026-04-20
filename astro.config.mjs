@@ -97,9 +97,9 @@ export default defineConfig({
 					collapsed: true,
 					items: [
 						{ label: 'History and motivation', slug: 'about' },
-						{ label: 'Specification', link: 'https://github.com/duckflux/spec/blob/main/SPEC.md' },
+						{ label: 'Specification', link: 'https://github.com/deepducks/spec/blob/main/SPEC.md' },
 						{ label: 'Roadmap', slug: 'about/roadmap' },
-						{ label: 'Changelog', link: 'https://github.com/duckflux/spec/blob/main/CHANGELOG.md' },
+						{ label: 'Changelog', link: 'https://github.com/deepducks/spec/blob/main/CHANGELOG.md' },
 					],
 				},
 			],
